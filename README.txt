@@ -1,0 +1,1 @@
+Загрузите проект на Vercel и подключите URL в BotFather -> Menu Button.
